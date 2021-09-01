@@ -33,4 +33,6 @@
 - [Trabalho Prático 1](https://github.com/LivDelgado/algoritmos-I-tp1)
 - [Trabalho Prático 2](https://github.com/LivDelgado/algoritmos-I-tp2)
 
-## [Organização de Computadores I](https://github.com/LivDelgado/oc1-trabalhos)
+## Organização de Computadores I
+- [Trabalho Prático 1](https://github.com/LivDelgado/oc1-trabalhos)
+- [Trabalho Prático 3](https://github.com/LivDelgado/organizacao-de-computadores-tp3)
